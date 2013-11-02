@@ -4,8 +4,8 @@
                    - added 'calculateRetinalThickness.m'.
 - [x] Evaluation of ILM and RPE
                    - [latest evaluation](https://github.com/pangyuteng/caserel/wiki/Evaluation-of-segmentation).
-- [ ] Macular detection
-                   - current stage of developtment, considering to use support vector machine ([K.A. Vermeer, et al](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3114239/)).
+- [ ] Fovea detection
+                   - current stage of development, considering to use support vector machine ([K.A. Vermeer, et al](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3114239/)).
 - [ ] Vessel detection
 - [ ] Minimize the use of constants
 - [ ] Final evaluation of segmentation using publicaly available datasets
