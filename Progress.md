@@ -8,4 +8,4 @@
                    - current stage of development, considering to use support vector machine ([K.A. Vermeer, et al](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3114239/)).
 - [ ] Vessel detection
 - [ ] Minimize the use of constants
-- [ ] Final evaluation of segmentation using publicaly available datasets
+- [ ] Final evaluation of segmentation using publicly available datasets
